@@ -1,0 +1,19 @@
+FILE 01: CHUỖI PROMPT (PROMPT CHAINING) - SINH MÃ NGUỒN VÀ SỬA CODE
+
+--- PROMPT 1: Sinh mã nguồn API cơ bản ---
+Hãy đóng vai một Senior Backend Developer. Dựa trên tài liệu SRS dự án eKYC của ABC Bank, hãy xây dựng API endpoint cho chức năng 'Đăng ký mở tài khoản cơ bản' bằng Java Spring Boot (phiên bản Java 17).
+
+Yêu cầu kỹ thuật:
+1. Input Request: fullName, phone, email, citizenId.
+2. Output Response: accountId, accountNumber, status (PENDING/ACTIVE).
+3. Tạo cấu trúc thư mục đầy đủ chuẩn MVC: Entity, DTO (Request/Response), Repository, Service (Interface & Impl), Controller.
+4. Áp dụng Data Validation (Hibernate Validator): 
+   - citizenId bắt buộc đúng 12 chữ số.
+   - phone phải chuẩn định dạng số điện thoại Việt Nam (10 số).
+   - email chuẩn định dạng.
+5. Viết JavaDoc giải thích các class/method và comment bằng tiếng Việt cho toàn bộ logic xử lý trong Service.
+6. Bonus: Viết mã nguồn Mermaid vẽ Architecture Diagram mô tả luồng: Client -> Controller -> Service -> Database.
+
+--- PROMPT 2: Ép AI sửa code / Thêm tính năng ---
+Code rất tốt. Tuy nhiên, tôi nhận thấy còn thiếu một Business Rule. Bây giờ tôi muốn bổ sung logic: Nếu độ dài của `fullName` nhập vào nhỏ hơn 5 ký tự thì hệ thống phải chặn lại và throw ra một ngoại lệ `IllegalArgumentException("Họ và tên quá ngắn, không hợp lệ")`. 
+Hãy sửa lại nội dung của hàm `registerAccount` trong class `AccountServiceImpl` để đáp ứng yêu cầu này.
